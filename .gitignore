@@ -1,0 +1,4 @@
+still-*.png
+*.video-only.mp4
+audio.m4a
+__pycache__/
